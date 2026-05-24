@@ -54,6 +54,14 @@ Exit SWI-Prolog with:
 ?- halt.
 ```
 
+## Testing
+
+Run the test suite with:
+
+```sh
+swipl -q -s kakuro_test.pl -g run_tests,halt
+```
+
 ## Adding More Queries
 
 Edit or create another `.pl` file that consults `kakuro.pl`:
